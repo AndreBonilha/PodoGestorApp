@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodoGestor Pro V4 • Gestão Clínica Podológica</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/app-custom.css" />
+  <link rel="stylesheet" href="/fonts/inter.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-mint/20 selection:text-petrol">
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-[9999] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Modal Container -->
+  <div id="modal-root" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-3 sm:p-5 overflow-y-auto"></div>
+
+  <!-- Preferências de aparência: disponíveis a partir do login e de todos os perfis. -->
+  <dialog id="pg-theme-dialog" aria-labelledby="pg-theme-title"></dialog>
+
+  <!-- Main Application Shell -->
+  <div id="app-root" class="min-h-screen flex flex-col"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.pem
+*.key
+*.p12
+*.pfx
+data/*
+!data/.gitkeep
+*.csv
+*.sql.gz
+*.sqlite*
+*.log
+coverage/
